@@ -1,4 +1,10 @@
-import type { CycleResult } from './cycle'
+export interface TraceData {
+  theta: number[]
+  pressure: number[]
+  volume: number[]
+  imepNet: number
+  peakPressure: number
+}
 
 export interface Snapshot {
   t: number
@@ -19,5 +25,5 @@ export interface EngineDataSource {
   setThrottle(v: number): void
   setLoad(nm: number): void
   onSnapshot(cb: (s: Snapshot) => void): () => void
-  getTrace(): Promise<CycleResult>
+  getTrace(): Promise<TraceData>
 }

@@ -1,6 +1,6 @@
 import { ENGINE, interp } from './params'
 
-export function volumetricEfficiency(rpm: number, throttle: number): number {
+export function volumetricEfficiency(rpm: number, _throttle: number): number {
   return interp(ENGINE.veTable, rpm) * ENGINE.veScale
 }
 

@@ -1,4 +1,4 @@
-import { ENGINE, R_AIR, clearanceVolume, pistonArea, displacedVolumePerCyl } from './params'
+import { ENGINE, R_AIR, pistonArea, displacedVolumePerCyl } from './params'
 import { wiebe } from './wiebe'
 
 export interface CycleOp {

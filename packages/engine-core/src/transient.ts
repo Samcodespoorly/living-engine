@@ -36,7 +36,6 @@ export function stepTransient(
   const t = Math.max(throttle, idleFloor)
   const fuelCut = state.rpm >= ENGINE.redlineRpm
   const engineTorque = fuelCut ? 0 : quasiSteadyTorque(state.rpm, t)
-  const omega = (state.rpm * 2 * Math.PI) / 60
   const domega = (engineTorque - loadTorque) / ENGINE.inertia
   const rpm = Math.max(0, state.rpm + ((domega * 60) / (2 * Math.PI)) * dt)
 
