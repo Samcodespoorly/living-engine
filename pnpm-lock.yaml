@@ -10,6 +10,9 @@ importers:
 
   app:
     dependencies:
+      '@living-engine/driveline':
+        specifier: workspace:*
+        version: link:../packages/driveline
       '@living-engine/engine-core':
         specifier: workspace:*
         version: link:../packages/engine-core
