@@ -66,6 +66,19 @@ importers:
         specifier: ^8.1.1
         version: 8.1.3(@types/node@24.13.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.0)
 
+  packages/driveline:
+    dependencies:
+      '@living-engine/engine-core':
+        specifier: workspace:*
+        version: link:../engine-core
+    devDependencies:
+      typescript:
+        specifier: ^5.7.0
+        version: 5.9.3
+      vitest:
+        specifier: ^3.0.0
+        version: 3.2.6(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.32.0)(tsx@4.23.0)
+
   packages/engine-core:
     devDependencies:
       tsx:
