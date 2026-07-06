@@ -1,0 +1,9 @@
+{
+  "name": "living-engine",
+  "private": true,
+  "scripts": {
+    "test": "pnpm -r test",
+    "build": "pnpm --filter app build",
+    "dev": "pnpm --filter app dev"
+  }
+}
