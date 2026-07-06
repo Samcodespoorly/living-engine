@@ -71,14 +71,22 @@ export const ENGINE: EngineParams = {
     [5000, 56],
     [6500, 66],
   ],
+  // Identified from the stock dyno fixture by scripts/calibrate.ts — the one
+  // fitted table in the model; everything else is first-principles or
+  // literature. Low-rpm plateau is consistent with ACIS long runners.
   veTable: [
-    [1000, 0.78],
-    [2000, 0.83],
-    [3000, 0.86],
-    [4000, 0.9],
-    [4800, 0.92],
-    [5800, 0.87],
-    [6500, 0.8],
+    [1500, 0.9162],
+    [2000, 0.8909],
+    [2500, 0.8813],
+    [3000, 0.8841],
+    [3500, 0.885],
+    [4000, 0.889],
+    [4400, 0.8879],
+    [4800, 0.8814],
+    [5200, 0.86],
+    [5800, 0.8179],
+    [6200, 0.7638],
+    [6500, 0.7153],
   ],
   veScale: 1.0, // *
   mapWotKpa: 98,
