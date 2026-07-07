@@ -4,7 +4,7 @@ A first-principles digital twin of my 1995 Toyota Soarer's stock 2JZ-GE, in the 
 
 Not an animation — a crank-angle-resolved cycle simulation (Wiebe heat release, single-zone first law, Chen-Flynn friction, identified VE map) that reproduces the published stock dyno curve within ±5%, drives a 3D model of the engine, and races the actual car down a quarter mile through its real R154 gearing. The same model is implemented independently in MATLAB and both must agree within 2% — in CI.
 
-**Live:** _deploy URL_ · **Docs:** [docs/PHYSICS.md](docs/PHYSICS.md) (every equation, with the test that pins it) · [docs/MANUAL.md](docs/MANUAL.md) (how to modify it)
+**Live:** https://living-engine.vercel.app · **Docs:** [docs/PHYSICS.md](docs/PHYSICS.md) (every equation, with the test that pins it) · [docs/MANUAL.md](docs/MANUAL.md) (how to modify it)
 
 ## The claims, and where they're enforced
 
